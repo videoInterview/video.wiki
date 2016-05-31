@@ -5,7 +5,7 @@ Here are some friendly tips for our small team.
 ## 1. Open a issue:
 
 An issue should be create with Milestone and label.
-Milestone is a collections of issues, which could be a new feature or a time period. Label are different types of issues.
+Milestone is a collections of issues, which could be a new feature or a time period(due). Label are different types of issues.
 
 see https://guides.github.com/features/issues/
 
