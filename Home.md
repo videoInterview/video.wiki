@@ -4,6 +4,7 @@ Here are some friendly tips for our small team.
 
 ## 1. Open a issue:
 
+One should not directly work on master branch, a issue instead.
 An issue should be create with Milestone and label.
 Milestone is a collections of issues, which could be a new feature or a time period(due). Label are different types of issues.
 
