@@ -12,17 +12,17 @@ see https://guides.github.com/features/issues/
 
 An issue could be assigned to assignee.
 An issue will be successful created with an issue id, which should like:
->  "#43"
+>  "issue43"
 
 ## 2. Work on an issue:
 When a member is assigned with an issue, he/she should create a branch with issue id as its name, which should like: 
->  "#43"
+>  "issue43"
 
 If this issue is related to other issue, the branch name should like:
->  "#43-#54"
+>  "issue43-issue54"
 
 Commit must be with a comment, which should start with an issue id and followed with a brief introduction, like:
->  "#43 - create a new doc"
+>  "issue43 - create a new doc"
 
 After that one could push the branch to remote, and create a pull request.
 
